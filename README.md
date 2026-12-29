@@ -53,6 +53,7 @@ The current portfolio uses a dark, space-inspired interface with gold highlights
 - **E-Commerce & Superstore Sales Analytics Platform** - Python and Pandas ETL with Power BI reporting for transaction, revenue, customer, and delivery analysis.
 - **HR Analytics & Attrition Intelligence Dashboard** - Workforce, headcount, salary, tenure, and attrition analysis in Power BI.
 - **FNP Orders & Sales Analytics Dashboard** - Interactive KPI and customer-insight dashboard for order and sales data.
+- **Zepto Inventory Data Analysis** - MySQL data cleaning and 8 analytical queries on pricing, discounts, stockouts, and estimated inventory value across 3,732 product records.
 - **Credit Card Spending Analytics in India** - Spending-pattern analysis and dashboard-driven insights.
 - **Marketing Analytics Dashboard** - Marketing performance and campaign analysis.
 - **Social Media Engagement Analytics** - Analysis of platform, content, and publishing-time performance.
