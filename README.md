@@ -51,6 +51,7 @@ The current portfolio uses a dark, space-inspired interface with gold highlights
 ## Selected Work
 
 - **Consumer Trends - End-to-End Data Analysis** - Python, MySQL, and Power BI pipeline analyzing 3,900 customer transactions across 10 SQL business queries and an interactive dashboard.
+- **Logistics Delivery Performance Analysis** - Supply-chain analytics with MySQL, Python (Pandas), and Power BI covering 15 business questions on delivery SLAs, carriers, routes, hubs, lead times, and quality inspections.
 - **E-Commerce & Superstore Sales Analytics Platform** - Python and Pandas ETL with Power BI reporting for transaction, revenue, customer, and delivery analysis.
 - **HR Analytics & Attrition Intelligence Dashboard** - Workforce, headcount, salary, tenure, and attrition analysis in Power BI.
 - **FNP Orders & Sales Analytics Dashboard** - Interactive KPI and customer-insight dashboard for order and sales data.
